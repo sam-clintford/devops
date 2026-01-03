@@ -1,0 +1,27 @@
+4) Docker
+For broken Docker install (if apt update fails):
+ls /etc/apt/sources.list.d/
+cat /etc/apt/sources.list.d/docker.sources
+sudo rm /etc/apt/sources.list.d/docker.sources
+sudo rm /etc/apt/sources.list.d/docker.list
+sudo apt update
+
+6) Jenkins
+Jenkins Notes:
+/var/lib/jenkins/secrets/initialAdminPassword
+sudo systemctl status jenkins
+http://localhost:8080
+
+
+sudo lsof -i :8080
+sudo systemctl stop jenkins
+
+aws configure        # if needed
+terraform init
+terraform validate
+terraform plan
+terraform apply
+terraform destroy
+
+ollama run llama3
+
